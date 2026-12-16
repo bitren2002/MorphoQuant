@@ -1,0 +1,11 @@
+Development tests completed:
+- Python syntax compilation: passed.
+- Synthetic ZIP replay: boolean SALMA PNG and uint8 EFD PNG, shape/polarity/path, raw perimeter and area checks: passed.
+- Deliberately corrupt raw area: correctly rejected; no partial-cohort analysis.
+- Pure smoothing and topology decomposition algebra, reference/IoU/ID invariance, ranking ties, AP, threshold small-event refusal, logistic regression checks: passed.
+- Frozen real table SHA256 verification and full table-only analysis: passed, 10,857 pairs.
+- Real frozen path/shape/polarity metadata replay: 10,857/10,857.
+- Fixed repeat 0 MMQA-TS: AUC 0.929689, AP 0.941604 on 2,967 SALMA heldout pairs; EFD AUC 0.666519, AP 0.032480 (9 positive).
+- Five repeated main species splits: MMQA-TS median AUC 0.938293 (range 0.928742–0.941621); MMQA-F median 0.942870; LR-Multi median 0.938227. Overlapping splits, descriptive only.
+- EFD local calibration: all 20 partitions (10 each at 20 and 40 scan groups) had fewer than 5 calibration positives. Correctly reported insufficient. SALMA few-label simulation generated 120 rows (source vs local, 3 methods, 2 budgets, 10 repetitions).
+- Development dependencies differ from first machine: numpy 2.3.5, pandas 2.2.3, cv2 4.13.0, scipy 1.17.0, scikit-image 0.26.0. Existing first-machine environment specified in requirements.txt. Real original pixels not available in development container; smoke test mandatory.

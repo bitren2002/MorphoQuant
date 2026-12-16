@@ -1,0 +1,8 @@
+python 3.11.18
+cv2 4.11.0
+numpy 1.26.4
+pandas 2.2.3
+skimage 0.25.2
+scipy 1.15.3
+Pillow 11.2.1
+requests 2.32.5

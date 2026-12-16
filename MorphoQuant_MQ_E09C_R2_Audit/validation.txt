@@ -1,0 +1,11 @@
+ACTUAL DEVELOPMENT TESTS
+1. Syntax/import and synthetic ZIP/pixel tests: PASS.
+2. Fixed-stage padding/translation test (14, 21, 37 pixels plus asymmetric background): PASS on synthetic mask.
+3. Empty stage / non-raw stage discrepancy preserved / raw mismatch rejected: PASS.
+4. Reference metadata perturbation test: PASS.
+5. Frozen E02/E03/E04/E08/E08B input SHA256 validation: PASS; 10857 complete pairs.
+6. Frozen E08B downstream reanalysis: 0 mismatched cells beyond tolerance.
+7. Same-input downstream comparison (E08B and R1): 0 mismatched cells beyond tolerance.
+8. Archived R1 comparison: 2 AUC cells differ in repeat 3, Main, MMQA-S and MMQA-TS; maximum absolute difference 3.0816394080979137e-7. Separate baseline review, not a crop effect.
+9. E03 and E04 historical e03.py SHA256 both 8c2b27e97dadf51547617c5f73ce611d5041cab25b46e64a25974d2e6332734f.
+Real original ZIPs absent in this development environment. Full 65142-stage pixel replay is PENDING on user's first Ubuntu. No runtime estimate or full real-data crop-invariance claim.

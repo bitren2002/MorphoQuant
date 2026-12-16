@@ -1,0 +1,11 @@
+Synthetic selftest exit code 0:
+salma 1 / 3
+efd 1 / 1
+SYNTHETIC_ONLY
+SYNTHETIC END-TO-END PASSED; real archive validation pending
+
+Actual inventory path replay (75876 records):
+reference keys=3674
+FAMeLeS candidate keys=3672
+intersection=3672
+Actual archive pixel validation pending.

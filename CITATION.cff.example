@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Replace the placeholders and rename to CITATION.cff after authorship approval. Cite the version DOI."
+title: "MorphoQuant: reference-free leaf perimeter risk screening"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: "CONFIRM_FAMILY_NAME"
+    given-names: "CONFIRM_GIVEN_NAMES"
+# repository-code: https://github.com/CONFIRMED_ACCOUNT/MorphoQuant
+# doi: CONFIRMED_SOFTWARE_VERSION_DOI

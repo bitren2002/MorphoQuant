@@ -1,0 +1,33 @@
+salma 1 / 3
+Verifying SALMA archive and frozen baseline...
+leaf 1/3; accepted 1; excluded 0
+leaf 3/3; accepted 3; excluded 0
+SYNTHETIC_ONLY
+Checking frozen inputs...
+Rank/serration summaries complete; selected masks: 3
+leaf 1/3; control rows 6; issues 0
+leaf 2/3; control rows 12; issues 0
+leaf 3/3; control rows 18; issues 0
+sheet audit: species 0
+sheet audit: species 1
+sheet audit: species 2
+SYNTHETIC_ONLY
+MQ-E05 SYNTHETIC END-TO-END PASSED; real image experiments pending
+
+Real E03 stage table, 2000 label bootstrap replicates:
+Rows 360
+ method     trait stage  reference_gap             metric  n_species  n_pairs  estimate  conditional_label_bootstrap_p025  conditional_label_bootstrap_p975  reps_valid
+FAMeLeS c_crofton   px3           0.05       raw_reversal         58     1372  0.104956                          0.052175                          0.170921        2000
+FAMeLeS c_crofton   px3           0.05 processed_reversal         58     1372  0.021137                          0.006622                          0.042602        2000
+FAMeLeS c_crofton   px3           0.05 reference_reversal         58     1372  0.005102                          0.000000                          0.017404        2000
+FAMeLeS c_crofton   px3           0.05 reversal_reduction         58     1372  0.083819                          0.033535                          0.143893        2000
+   Otsu c_crofton   px3           0.05       raw_reversal         58     1372  0.213557                          0.143883                          0.300757        2000
+   Otsu c_crofton   px3           0.05 processed_reversal         58     1372  0.027697                          0.011436                          0.049234        2000
+   Otsu c_crofton   px3           0.05 reference_reversal         58     1372  0.005102                          0.000000                          0.018104        2000
+   Otsu c_crofton   px3           0.05 reversal_reduction         58     1372  0.185860                          0.121513                          0.265583        2000
+  SALMA c_crofton   px3           0.05       raw_reversal         58     1372  0.129738                          0.078072                          0.186583        2000
+  SALMA c_crofton   px3           0.05 processed_reversal         58     1372  0.026968                          0.008075                          0.052370        2000
+  SALMA c_crofton   px3           0.05 reference_reversal         58     1372  0.005102                          0.000000                          0.018409        2000
+  SALMA c_crofton   px3           0.05 reversal_reduction         58     1372  0.102770                          0.054761                          0.159282        2000
+
+Real native mask replay pending.

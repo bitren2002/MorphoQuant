@@ -1,0 +1,14 @@
+Development validation (2026-12-13):
+- py_compile: PASS.
+- Synthetic end-to-end ZIP replay: 3 leaves, 9 pairs, 63 stage rows, 18 controlled perturbations, EFD candidate inventory: PASS.
+- Deliberate baseline mismatch excludes entire leaf (6 pairs retained): PASS.
+- Decomposition identity, hole/component direction on synthetic geometry, original 2px Boundary IoU equivalence, exact equal-IoU construction: PASS.
+- Nonempty rank summary and fixed-pair stability logic: PASS (synthetic 3 species, 10 leaves each).
+- Actual E02A-R metrics table replay (not original mask pixels): 3365 frozen leaves, 10095 rows, all 20190 exact reference/prediction path classification checks PASS. Main 3027, low contrast 129, diverse 209.
+- Actual source SALMA/EFD ZIP pixel validation: NOT performed here; first machine smoke required. Local development libraries differ from pinned first-machine environment (OpenCV 4.13.0, NumPy 2.3.5, pandas 2.2.3, SciPy 1.17.0, scikit-image 0.26.0, Pillow 12.3.0). Full runtime not measured.
+
+E03-R regression validation:
+- Mixed actual one-bit PNG (True and False foreground) and 8-bit PNG (255 foreground) synthetic end-to-end: 3 leaves, 9 pairs PASS.
+- Deliberate incorrect polarity excludes whole leaf, with foreground changed reason: PASS.
+- Actual E02A-R table SHA256 111f18f59578e03db3e266cb59d9dfd26421f47c29ae46e0d5fabeecba27b938: all 10095 pairs parse both polarity columns successfully (reference True 7659; 255 2436; prediction 255 10095).
+- Actual original SALMA pixel replay remains pending on first machine.

@@ -1,0 +1,8 @@
+Hashing external archive...
+Unique filename candidates: 4 / 4
+Checking pair 1/4
+pair 1/4; measured 1; issues 0
+SYNTHETIC_ONLY
+MQ-E04 SYNTHETIC END-TO-END PASSED; real metadata/pixels pending
+
+Real EFD inventory replay: 776 unique pairs, 776 rotated images, 763 unique JSON, 776 crop and contour. Real raw archive not present in development environment.

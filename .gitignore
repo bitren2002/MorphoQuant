@@ -1,0 +1,10 @@
+data/
+results/
+reproduced/
+__pycache__/
+*.pyc
+.venv/
+.env
+*.zip
+*.tar.gz
+.DS_Store
