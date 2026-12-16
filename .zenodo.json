@@ -1,0 +1,33 @@
+{
+  "title": "MorphoQuant: reference-free leaf perimeter risk screening",
+  "version": "1.0.0",
+  "upload_type": "software",
+  "description": "MorphoQuant software and reproduction instructions for reference-free screening of leaf perimeter measurement discrepancies. The archive accompanies the retrospective R2 study; the separate aggregate dataset is available at https://doi.org/10.5281/zenodo.25291292. Original images, masks and trained models are not included. The MIT licence applies to original software and associated documentation, not third-party data.",
+  "creators": [
+    {
+      "name": "Ren, Zhimin",
+      "affiliation": "Department of Intelligent Manufacturing, Changzhou Vocational Institute of Textile and Garment, Changzhou 213164, China"
+    },
+    {
+      "name": "Bao, Yi",
+      "affiliation": "Department of Intelligent Manufacturing, Changzhou Vocational Institute of Textile and Garment, Changzhou 213164, China"
+    }
+  ],
+  "keywords": [
+    "image processing",
+    "leaf morphometry",
+    "perimeter",
+    "reference-free screening",
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25291292",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    }
+  ],
+  "license": "mit",
+  "access_right": "open",
+  "language": "eng"
+}

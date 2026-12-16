@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "MorphoQuant: reference-free leaf perimeter risk screening"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: "Ren"
+    given-names: "Zhimin"
+    affiliation: "Department of Intelligent Manufacturing, Changzhou Vocational Institute of Textile and Garment, Changzhou 213164, China"
+  - family-names: "Bao"
+    given-names: "Yi"
+    affiliation: "Department of Intelligent Manufacturing, Changzhou Vocational Institute of Textile and Garment, Changzhou 213164, China"
+repository-code: "https://github.com/bitren2002/MorphoQuant"
+license: MIT

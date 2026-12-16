@@ -2,6 +2,9 @@
 
 Companion implementation for **Reference-Free Screening of Leaf Perimeter Measurement Errors Using Contour Smoothing Sensitivity** (research reproducibility package, R2). This project is a retrospective risk-screening study on 10,857 published prediction/reference pairs (10,095 SALMA and 762 LeafContourEFD). MMQA-S measures the signed relative change in digital perimeter after Gaussian smoothing. It prioritises review, not automatic correction, and is especially informative for overestimation. No raw images, masks, models or third-party software distributions are included.
 
+## Authors
+Zhimin Ren and Yi Bao. Department of Intelligent Manufacturing, Changzhou Vocational Institute of Textile and Garment, Changzhou 213164, China. Zhimin Ren is the corresponding author of the accompanying manuscript.
+
 ## Install and quick test
 Use Python 3.11 (original run: 3.11.18). In a fresh environment use `python -m pip install -r requirements.txt`. Do not reinstall in the existing working environment. CPU only. `python demo_mmqa_s.py` runs a synthetic example. The original experiment directory names, Python files, dependency lists and development-time validation records are retained. Current instructions are consolidated in [REPRODUCE.md](REPRODUCE.md); obsolete and duplicate subdirectory READMEs have been omitted.
 
@@ -30,4 +33,4 @@ The first replays the R1 additional checks. The second compares historical and p
 ## Citation and availability
 The original data sources, version identifiers and checksums are documented in [DATA_SOURCES.md](DATA_SOURCES.md). See [REPRODUCE.md](REPRODUCE.md) for the original experiment sequence and [RELEASE_VALIDATION.md](RELEASE_VALIDATION.md) for verification results and limitations.
 
-The public data-version DOI is given above. Author-approved software citation metadata, the software licence and a separate software archive DOI have not yet been confirmed. See [LICENSING_PENDING.md](LICENSING_PENDING.md) for the approval requirements. Until these are confirmed, keep the repository private. The version label identifies the intended software release; it does not imply publication or an assigned DOI.
+The public data-version DOI is given above. Software citation metadata is provided in [CITATION.cff](CITATION.cff). The software repository is [bitren2002/MorphoQuant](https://github.com/bitren2002/MorphoQuant). The original software is licensed under the [MIT License](LICENSE); see [licensing and data attribution](LICENSING.md) for scope. The dataset DOI above is not a software DOI. A separate software-version DOI will be added when the v1.0.0 release is archived.
